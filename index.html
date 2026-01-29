@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>睡眠記録アプリ（フェーズ1）</title>
+
+    <!-- CSSは外部ファイル -->
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <h1>健康な睡眠をとろう！</h1>
+
+    <div id="list-page" class="page active">
+        <input type="text" id="sleep-input" placeholder="睡眠時間やメモを入力">
+        <button id="add-button">追加</button>
+        <div id="count-area">記録件数: 0件</div>
+        <div id="record-area"></div>
+    </div>
+
+
+    <div id="edit-page" class="page">
+        <h2>編集</h2>
+        <input type="text" id="edit-input">
+        <button id="save-button">保存</button>
+        <button id="cancel-button">キャンセル</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+/* 全体 */
+body {
+    font-family: "ヒラギノ角ゴ Pro", Meiryo, sans-serif;
+    background-color: #1a2238; /* 深いネイビー */
+    color: #e0e6f0; /* 明るめの文字色 */
+    margin: 0;
+    padding: 20px;
+}
+
+/* タイトル */
+h1 {
+    text-align: center;
+    color: #a8c0ff; /* やわらかい水色 */
+    margin-bottom: 30px;
+}
+
+/* ページごとに表示/非表示 */
+.page {
+    display: none;
+}
+.page.active {
+    display: block;
+}
+
+/* 入力フォーム */
+#sleep-input, #edit-input {
+    width: calc(100% - 120px);
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #3b4a6b;
+    border-radius: 5px;
+    margin-right: 10px;
+    background-color: #2b3754;
+    color: #e0e6f0;
+}
+
+/* 入力欄フォーカス時 */
+#sleep-input:focus, #edit-input:focus {
+    outline: none;
+    border-color: #7aaaff;
+}
+
+/* ボタン */
+button {
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #4d6eb1;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #7aaaff;
+}
+
+/* 記録エリア */
+.record-item {
+    background-color: #2b3754;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* テキスト */
+.record-item p {
+    margin: 0;
+    flex-grow: 1;
+}
+
+/* 完了した場合 */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6; /* 達成感を少し薄く */
+}
+
+/* 記録件数 */
+#count-area {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: right;
+    color: #a8c0ff;
+}
+
+/* 編集ページ */
+#edit-page {
+    background-color: #2b3754;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* 編集ボタン・削除ボタン色分け */
+.record-item button:nth-child(2) { /* 完了/未完了 */
+    background-color: #7aaaff;
+}
+.record-item button:nth-child(3) { /* 編集 */
+    background-color: #4dbb8c;
+}
+
